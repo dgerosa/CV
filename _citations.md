@@ -1,29 +1,29 @@
 ## Citation Summary
 
-- **Total ADS citations**: 11699
-- **Total INSPIRE citations**: 12662
-- **Total MAX citations**: 12834
+- **Total ADS citations**: 11703
+- **Total INSPIRE citations**: 12669
+- **Total MAX citations**: 12843
 - **h-index**: 51
 
 ## Paper list sorted by citation count
 
 | # | Author | Year | Title | ADS | INSPIRE | MAX |
 |---|--------|------|-------|-----|---------|-----|
-| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1602 | 1799 | 1799 |
+| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1601 | 1800 | 1800 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 958 | 1052 | 1052 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1006 | 884 | 1006 |
-| **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 541 | 563 | 563 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1008 | 886 | 1008 |
+| **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 542 | 564 | 564 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 504 | 534 | 534 |
-| **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 514 | 514 |
+| **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 515 | 515 |
 | **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 393 | 453 | 453 |
 | **8** | Gerosa | 2017 | Are merging black holes born from stellar collapse or previous mergers? | 369 | 400 | 400 |
-| **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 351 | 376 | 376 |
-| **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 242 | 274 | 274 |
+| **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 352 | 376 | 376 |
+| **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 242 | 275 | 275 |
 | **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 233 | 258 | 258 |
 | **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 157 | 184 | 184 |
 | **13** | Gerosa | 2015 | Multi-timescale analysis of phase transitions in precessing black-hole binaries | 150 | 177 | 177 |
-| **14** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 163 | 175 | 175 |
-| **15** | Gerosa | 2013 | Resonant-plane locking and spin alignment in stellar-mass black-hole binaries: a diagnostic of compact-binary formation | 151 | 168 | 168 |
+| **14** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 163 | 176 | 176 |
+| **15** | Gerosa | 2013 | Resonant-plane locking and spin alignment in stellar-mass black-hole binaries: a diagnostic of compact-binary formation | 151 | 169 | 169 |
 | **16** | Islam | 2021 | Eccentric binary black hole surrogate models for the gravitational waveform and remnant properties: comparable mass, nonspinning case | 144 | 157 | 157 |
 | **17** | Ng | 2018 | Gravitational-wave astrophysics with effective-spin measurements: asymmetries and selection biases | 127 | 143 | 143 |
 | **18** | Kesden | 2015 | Effective potentials and morphological transitions for binary black-hole spin precession | 117 | 141 | 141 |
@@ -38,8 +38,8 @@
 | **27** | Vitale | 2017 | Impact of Bayesian priors on the characterization of binary black hole coalescences | 95 | 108 | 108 |
 | **28** | Moore | 2019 | Are stellar-mass black-hole binaries too quiet for LISA? | 94 | 107 | 107 |
 | **29** | Gerosa | 2021 | A generalized precession parameter $$\chi_\mathrm{p}$$ to interpret gravitational-wave data | 79 | 93 | 93 |
-| **30** | O'Shaughnessy | 2017 | Inferences about supernova physics from gravitational-wave measurements: GW151226 spin misalignment as an indicator of strong black-hole natal kicks | 82 | 93 | 93 |
-| **31** | Korol | 2020 | Populations of double white dwarfs in Milky Way satellites and their detectability with LISA | 92 | 91 | 92 |
+| **30** | Korol | 2020 | Populations of double white dwarfs in Milky Way satellites and their detectability with LISA | 93 | 91 | 93 |
+| **31** | O'Shaughnessy | 2017 | Inferences about supernova physics from gravitational-wave measurements: GW151226 spin misalignment as an indicator of strong black-hole natal kicks | 82 | 93 | 93 |
 | **32** | Bouffanais | 2019 | Constraining the fraction of binary black holes formed in isolation and young star clusters with gravitational-wave data | 80 | 82 | 82 |
 | **33** | Horbatsch | 2015 | Tensor-multi-scalar theories: relativistic stars and 3+1 decomposition | 75 | 79 | 79 |
 | **34** | Mould | 2022 | Deep learning and Bayesian inference of gravitational-wave populations: hierarchical black-hole mergers | 71 | 77 | 77 |
@@ -134,7 +134,7 @@
 | **123** | Giarda | 2025 | Accelerated inference of binary black-hole populations from the stochastic gravitational-wave background | 5 | 5 | 5 |
 | **124** | Gerosa | 2018 | Surprises from the spins: astrophysics and relativity with detections of spinning black-hole mergers | 4 | 5 | 5 |
 | **125** | Gerosa | 2023 | QLUSTER: quick clusters of merging binary black holes | 4 | 0 | 4 |
-| **126** | Dossena | 2026 | Not all spins of black-hole binaries formed in clusters are isotropic and not all spins of black-hole binaries formed in isolation are aligned | 2 | 2 | 2 |
+| **126** | Dossena | 2026 | Not all spins of black-hole binaries formed in clusters are isotropic and not all spins of black-hole binaries formed in isolation are aligned | 2 | 1 | 2 |
 | **127** | Borhanian | 2026 | Impact of facility timing and coordination for next-generation gravitational-wave detectors | 1 | 2 | 2 |
 | **128** | Loutrel | 2026 | Probing modified gravitational-wave dispersion with bursts from eccentric black-hole binaries | 2 | 1 | 2 |
 | **129** | Tornotti | 2025 | Bayesian luminosity function estimation in multidepth datasets with selection effects: a case study for $$3<z<5$$ Lyman $$\alpha$$ emitters | 2 | 1 | 2 |
@@ -216,4 +216,4 @@
 
 
 <br><br>
-*Last updated: 2026-11-29 08:55:56 UTC*
+*Last updated: 2026-11-30 08:07:33 UTC*
