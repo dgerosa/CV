@@ -34,7 +34,7 @@ if submitted:
         "author":   "F. De Santi, D. Gerosa, M. Mould",
         "journal":  "",
         "link":     "",
-        "arxiv":    "arXiv:2611.17428 [[astro-ph.HE]]",
+        "arxiv":    "arXiv:2611.17428 [astro-ph.HE]",
         "ads":      "2026arXiv261117428D",
         "inspire":  "DeSanti:2026gdv",
         "more":     ""
