@@ -11,7 +11,7 @@
 **7.**
 *Gravitational-wave hierarchical inference from population samples.*\
 F. De Santi, **D. Gerosa**, M. Mould.\
-<a href="https://arxiv.org/abs/2611.17428" style="color: inherit; text-decoration: none;">arXiv:2611.17428 [[astro-ph.HE]]</a>.
+<a href="https://arxiv.org/abs/2611.17428" style="color: inherit; text-decoration: none;">arXiv:2611.17428 [astro-ph.HE]</a>.
  
 **6.**
 *Population inference of eccentric binary black holes using asymptotic constants of motion.*\
@@ -750,4 +750,4 @@ E. Berti, et al. (53 authors incl. **D. Gerosa**).\
 
 
 <br><br>
-*Last updated: 2026-11-30 10:02:47 UTC*
+*Last updated: 2026-11-30 18:33:21 UTC*
