@@ -30,6 +30,17 @@ if submitted:
     papers['submitted']['data'] = []
 
     papers['submitted']['data'].append({
+        "title":    "Universal spiral structure in the transition from black-hole ringdown to tail",
+        "author":   "N. Rao, N. Loutrel, K. Destounis, S. Ma, E. Berti, D. Gerosa",
+        "journal":  "",
+        "link":     "",
+        "arxiv":    "arXiv:2612.00160 [gr-qc]",
+        "ads":      "2026arXiv261200160R",
+        "inspire":  "Rao:2026aps",
+        "more":     ""
+        })
+    
+    papers['submitted']['data'].append({
         "title":    "Gravitational-wave hierarchical inference from population samples",
         "author":   "F. De Santi, D. Gerosa, M. Mould",
         "journal":  "",
