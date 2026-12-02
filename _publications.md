@@ -1,5 +1,5 @@
 ## Summary
-**7** [Submitted papers](#submitted-papers)\
+**8** [Submitted papers](#submitted-papers)\
 **120** [Papers published in major peer-reviewed journals](#papers-published-in-major-peer-reviewed-journals)\
 **15** [Other publications (white papers, proceedings, etc.)](#other-publications-white-papers-proceedings-etc)
 
@@ -8,6 +8,11 @@
 
 ## Submitted papers
 
+**8.**
+*Universal spiral structure in the transition from black-hole ringdown to tail.*\
+N. Rao, N. Loutrel, K. Destounis, S. Ma, E. Berti, **D. Gerosa**.\
+<a href="https://arxiv.org/abs/2612.00160" style="color: inherit; text-decoration: none;">arXiv:2612.00160 [gr-qc]</a>.
+ 
 **7.**
 *Gravitational-wave hierarchical inference from population samples.*\
 F. De Santi, **D. Gerosa**, M. Mould.\
@@ -750,4 +755,4 @@ E. Berti, et al. (53 authors incl. **D. Gerosa**).\
 
 
 <br><br>
-*Last updated: 2026-12-01 17:33:40 UTC*
+*Last updated: 2026-12-02 10:49:40 UTC*
