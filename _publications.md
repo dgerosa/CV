@@ -56,7 +56,7 @@ M. Chiaberge, T. Morishita, M. Boschini, S. Bianchi, A. Capetti, G. Castignani, 
 **120.**
 *Not all spins of black-hole binaries formed in clusters are isotropic and not all spins of black-hole binaries formed in isolation are aligned.*\
 S. Dossena, **D. Gerosa**, T. Bruel.\
-Physical Review D in press. <a href="https://arxiv.org/abs/2609.31879" style="color: inherit; text-decoration: none;">arXiv:2609.31879 [astro-ph.HE]</a>.
+<a href="https://journals.aps.org/prd/abstract/10.1103/qnf2-fh2j" style="color: inherit; text-decoration: none;">Physical Review D 114 (2026) 123033</a>. <a href="https://arxiv.org/abs/2609.31879" style="color: inherit; text-decoration: none;">arXiv:2609.31879 [astro-ph.HE]</a>.
  
 **119.**
 *Population-level correlations in Bayesian statistics: an illustrative model for gravitational-wave astronomy.*\
@@ -755,4 +755,4 @@ E. Berti, et al. (53 authors incl. **D. Gerosa**).\
 
 
 <br><br>
-*Last updated: 2026-12-10 15:30:51 UTC*
+*Last updated: 2026-12-11 13:29:56 UTC*
