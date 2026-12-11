@@ -1,25 +1,25 @@
 ## Citation Summary
 
-- **Total ADS citations**: 11762
+- **Total ADS citations**: 11767
 - **Total INSPIRE citations**: 12827
-- **Total MAX citations**: 12991
+- **Total MAX citations**: 12992
 - **h-index**: 51
 
 ## Paper list sorted by citation count
 
 | # | Author | Year | Title | ADS | INSPIRE | MAX |
 |---|--------|------|-------|-----|---------|-----|
-| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1606 | 1816 | 1816 |
+| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1816 | 1816 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1055 | 1055 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1016 | 897 | 1016 |
-| **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 546 | 578 | 578 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1017 | 897 | 1017 |
+| **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 547 | 578 | 578 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 507 | 539 | 539 |
 | **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 522 | 522 |
 | **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 397 | 462 | 462 |
 | **8** | Gerosa | 2017 | Are merging black holes born from stellar collapse or previous mergers? | 370 | 403 | 403 |
 | **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 352 | 379 | 379 |
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 243 | 276 | 276 |
-| **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 234 | 264 | 264 |
+| **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 236 | 264 | 264 |
 | **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 159 | 190 | 190 |
 | **13** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 165 | 180 | 180 |
 | **14** | Gerosa | 2015 | Multi-timescale analysis of phase transitions in precessing black-hole binaries | 150 | 177 | 177 |
@@ -216,4 +216,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-11 13:29:56 UTC*
+*Last updated: 2026-12-11 16:35:31 UTC*
