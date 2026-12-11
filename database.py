@@ -126,8 +126,8 @@ if published:
     papers['published']['data'].append({
         "title":    "Not all spins of black-hole binaries formed in clusters are isotropic and not all spins of black-hole binaries formed in isolation are aligned",
         "author":   "S. Dossena, D. Gerosa, T. Bruel",
-        "journal":  "\prd in press.",
-        "link":     "",
+        "journal":  "\prd 114 (2026) 123033",
+        "link":     "https://journals.aps.org/prd/abstract/10.1103/qnf2-fh2j",
         "arxiv":    "arXiv:2609.31879 [astro-ph.HE]",
         "ads":      "2026arXiv260931879D",
         "inspire":  "Dossena:2026cwf",
