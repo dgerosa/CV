@@ -1,8 +1,8 @@
 ## Citation Summary
 
-- **Total ADS citations**: 11767
+- **Total ADS citations**: 11770
 - **Total INSPIRE citations**: 12827
-- **Total MAX citations**: 12992
+- **Total MAX citations**: 12995
 - **h-index**: 51
 
 ## Paper list sorted by citation count
@@ -11,7 +11,7 @@
 |---|--------|------|-------|-----|---------|-----|
 | **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1816 | 1816 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1055 | 1055 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1017 | 897 | 1017 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1020 | 897 | 1020 |
 | **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 547 | 578 | 578 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 507 | 539 | 539 |
 | **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 522 | 522 |
@@ -216,4 +216,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-11 16:35:31 UTC*
+*Last updated: 2026-12-12 15:45:33 UTC*
