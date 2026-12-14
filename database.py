@@ -3273,7 +3273,7 @@ if fellowships:
         "where":        "Milano-Bicocca and U. of the Basque Country",
         "fellowship":   "Basque Government Fellowship",
         "start":        "2027",
-        "end":          "current",
+        "end":          "upcoming",
         "bio":          "None",
         "email":        "coming soon!",
         "current":      False,
