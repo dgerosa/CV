@@ -3276,7 +3276,7 @@ if fellowships:
         "end":          "current",
         "bio":          "None",
         "email":        "coming soon!",
-        "current":      True,
+        "current":      False,
         })    
     
     group['fellowships']['data'].append({
