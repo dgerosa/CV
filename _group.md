@@ -137,7 +137,7 @@ Here are the amazing students who are currently completing research projects wit
 - **Michele Mancarella**. Milano-Bicocca, 2022–2024. Supported by the ERC. Then faculty at the University of Aix-Marseille (France).
 - **Nathan Steinle**. Birmingham, 2021–2023. Supported by the Leverhulme Trust. Then postdoc at the University of Manitoba, Winnipeg (Canada).
 - **Nicola Giacobbo**. Birmingham, 2020–2021. Supported by the Leverhulme Trust. Then software developer at IRS Srl (Italy).
-- **Angela Borchers**. Milano-Bicocca and U. of the Basque Country, 2027–upcoming.
+- **Angela Borchers**. Milano-Bicocca and U. Basque Country, 2027–upcoming.
 
 ## Former PhD students
 
@@ -244,4 +244,4 @@ Here are the amazing students who are currently completing research projects wit
 
 
 <br><br>
-*Last updated: 2026-12-14 08:39:18 UTC*
+*Last updated: 2026-12-14 10:30:47 UTC*

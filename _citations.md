@@ -1,8 +1,8 @@
 ## Citation Summary
 
 - **Total ADS citations**: 11777
-- **Total INSPIRE citations**: 12862
-- **Total MAX citations**: 13028
+- **Total INSPIRE citations**: 12860
+- **Total MAX citations**: 13026
 - **h-index**: 51
 
 ## Paper list sorted by citation count
@@ -12,7 +12,7 @@
 | **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1606 | 1816 | 1816 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1055 | 1055 |
 | **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1022 | 899 | 1022 |
-| **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 548 | 581 | 581 |
+| **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 548 | 580 | 580 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 540 | 540 |
 | **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 522 | 522 |
 | **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 397 | 462 | 462 |
@@ -21,7 +21,7 @@
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 244 | 277 | 277 |
 | **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 236 | 265 | 265 |
 | **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 159 | 191 | 191 |
-| **13** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 165 | 180 | 180 |
+| **13** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 165 | 179 | 179 |
 | **14** | Gerosa | 2015 | Multi-timescale analysis of phase transitions in precessing black-hole binaries | 150 | 178 | 178 |
 | **15** | Gerosa | 2013 | Resonant-plane locking and spin alignment in stellar-mass black-hole binaries: a diagnostic of compact-binary formation | 152 | 169 | 169 |
 | **16** | Islam | 2021 | Eccentric binary black hole surrogate models for the gravitational waveform and remnant properties: comparable mass, nonspinning case | 144 | 160 | 160 |
@@ -216,4 +216,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-14 08:39:18 UTC*
+*Last updated: 2026-12-14 10:30:47 UTC*
