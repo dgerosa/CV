@@ -3269,6 +3269,17 @@ if fellowships:
     group['fellowships']['data'] = []
 
     group['fellowships']['data'].append({
+        "name":         "Angela Borchers",
+        "where":        "Milano-Bicocca and University of the Basque Country",
+        "fellowship":   "Basque Government Postdoctoral Fellowship",
+        "start":        "2027",
+        "end":          "current",
+        "bio":          "None",
+        "email":        "coming soon!",
+        "current":      True,
+        })    
+    
+    group['fellowships']['data'].append({
         "name":         "Alexandre Toubiana",
         "where":        "Milano-Bicocca",
         "fellowship":   "MUR Young Researchers Fellow",
