@@ -3270,7 +3270,7 @@ if fellowships:
 
     group['fellowships']['data'].append({
         "name":         "Angela Borchers",
-        "where":        "Milano-Bicocca and U. of the Basque Country",
+        "where":        "Milano-Bicocca and U. Basque Country",
         "fellowship":   "Basque Government Fellowship",
         "start":        "2027",
         "end":          "upcoming",
