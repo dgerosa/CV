@@ -1,8 +1,8 @@
 ## Citation Summary
 
-- **Total ADS citations**: 11777
+- **Total ADS citations**: 11774
 - **Total INSPIRE citations**: 12912
-- **Total MAX citations**: 13075
+- **Total MAX citations**: 13074
 - **h-index**: 51
 
 ## Paper list sorted by citation count
@@ -11,11 +11,11 @@
 |---|--------|------|-------|-----|---------|-----|
 | **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1825 | 1825 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1058 | 1058 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1022 | 900 | 1022 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1021 | 900 | 1021 |
 | **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 546 | 583 | 583 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 542 | 542 |
 | **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 523 | 523 |
-| **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 397 | 466 | 466 |
+| **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 395 | 466 | 466 |
 | **8** | Gerosa | 2017 | Are merging black holes born from stellar collapse or previous mergers? | 370 | 407 | 407 |
 | **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 352 | 384 | 384 |
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 245 | 278 | 278 |
@@ -37,8 +37,8 @@
 | **26** | Taylor | 2018 | Mining gravitational-wave catalogs to understand binary stellar evolution: a new hierarchical bayesian framework | 103 | 112 | 112 |
 | **27** | Vitale | 2017 | Impact of Bayesian priors on the characterization of binary black hole coalescences | 96 | 110 | 110 |
 | **28** | Moore | 2019 | Are stellar-mass black-hole binaries too quiet for LISA? | 95 | 107 | 107 |
-| **29** | Gerosa | 2021 | A generalized precession parameter $$\chi_\mathrm{p}$$ to interpret gravitational-wave data | 79 | 95 | 95 |
-| **30** | Korol | 2020 | Populations of double white dwarfs in Milky Way satellites and their detectability with LISA | 94 | 95 | 95 |
+| **29** | Gerosa | 2021 | A generalized precession parameter $$\chi_\mathrm{p}$$ to interpret gravitational-wave data | 80 | 95 | 95 |
+| **30** | Korol | 2020 | Populations of double white dwarfs in Milky Way satellites and their detectability with LISA | 93 | 95 | 95 |
 | **31** | O'Shaughnessy | 2017 | Inferences about supernova physics from gravitational-wave measurements: GW151226 spin misalignment as an indicator of strong black-hole natal kicks | 82 | 94 | 94 |
 | **32** | Bouffanais | 2019 | Constraining the fraction of binary black holes formed in isolation and young star clusters with gravitational-wave data | 80 | 83 | 83 |
 | **33** | Mould | 2022 | Deep learning and Bayesian inference of gravitational-wave populations: hierarchical black-hole mergers | 71 | 81 | 81 |
@@ -146,19 +146,20 @@
 | **135** | Rao | 2026 | Universal spiral structure in the transition from black-hole ringdown to tail | 0 | 1 | 1 |
 | **136** | Anselmo | 2026 | Population inference of eccentric binary black holes using asymptotic constants of motion | 0 | 1 | 1 |
 | **137** | Gerosa | 2015 | Rival families: waveforms from resonant black-hole binaries as probes of their astrophysical formation history | 0 | 1 | 1 |
-| **138** | De Santi | 2026 | Gravitational-wave hierarchical inference from population samples | 0 | 0 | 0 |
-| **139** | Gerini | 2026 | Scalable early warning for binary neutron-star mergers in third-generation gravitational-wave detectors | 0 | 0 | 0 |
-| **140** | Boschini | 2026 | Latin hypercube sampling to reduce the variance in Monte Carlo integration: a practical guide and an application to gravitational-wave astronomy | 0 | 0 | 0 |
-| **141** | Leto di Priolo | 2026 | Targeting black holes from metal-poor progenitors with next-generation gravitational-wave detectors | 0 | 0 | 0 |
-| **142** | Gerosa | 2025 | Coincident morphological transitions in precessing black-hole binaries | 0 | 0 | 0 |
-| **143** | Gerosa | 2016 | Source modelling at the dawn of gravitational-wave astronomy | 0 | 0 | 0 |
-| **144** | Gerosa | 2014 | Spin alignment effects in black hole binaries | 0 | 0 | 0 |
+| **138** | Santos | 2026 | Reconstructing and interpreting waveform deviations in gravitational-wave astronomy | 0 | 0 | 0 |
+| **139** | De Santi | 2026 | Gravitational-wave hierarchical inference from population samples | 0 | 0 | 0 |
+| **140** | Gerini | 2026 | Scalable early warning for binary neutron-star mergers in third-generation gravitational-wave detectors | 0 | 0 | 0 |
+| **141** | Boschini | 2026 | Latin hypercube sampling to reduce the variance in Monte Carlo integration: a practical guide and an application to gravitational-wave astronomy | 0 | 0 | 0 |
+| **142** | Leto di Priolo | 2026 | Targeting black holes from metal-poor progenitors with next-generation gravitational-wave detectors | 0 | 0 | 0 |
+| **143** | Gerosa | 2025 | Coincident morphological transitions in precessing black-hole binaries | 0 | 0 | 0 |
+| **144** | Gerosa | 2016 | Source modelling at the dawn of gravitational-wave astronomy | 0 | 0 | 0 |
+| **145** | Gerosa | 2014 | Spin alignment effects in black hole binaries | 0 | 0 | 0 |
 
 ## Papers per year
 
 | Year | Paper count |
 |------|--------------|
-| 2026 | 23 |
+| 2026 | 24 |
 | 2025 | 19 |
 | 2024 | 10 |
 | 2023 | 11 |
@@ -180,7 +181,7 @@
 | Physical Review D | 67 |
 | Classical and Quantum Gravity | 13 |
 | Monthly Notices of the Royal Astronomical Society | 13 |
-| arXiv | 9 |
+| arXiv | 10 |
 | Physical Review Letters | 9 |
 | Astronomy & Astrophysics | 7 |
 | Astrophysical Journal | 5 |
@@ -207,7 +208,7 @@
 
 | Category | Paper Count |
 |----------|--------------|
-| gr-qc | 77 |
+| gr-qc | 78 |
 | astro-ph.HE | 49 |
 | astro-ph.GA | 9 |
 | astro-ph.CO | 2 |
@@ -216,4 +217,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-16 12:36:10 UTC*
+*Last updated: 2026-12-16 19:22:01 UTC*

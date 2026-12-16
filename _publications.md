@@ -1,5 +1,5 @@
 ## Summary
-**8** [Submitted papers](#submitted-papers)\
+**9** [Submitted papers](#submitted-papers)\
 **120** [Papers published in major peer-reviewed journals](#papers-published-in-major-peer-reviewed-journals)\
 **15** [Other publications (white papers, proceedings, etc.)](#other-publications-white-papers-proceedings-etc)
 
@@ -8,6 +8,11 @@
 
 ## Submitted papers
 
+**9.**
+*Reconstructing and interpreting waveform deviations in gravitational-wave astronomy.*\
+R. M. Santos, F. Duque, A. Toubiana, J. R. Gair, **D. Gerosa**.\
+<a href="https://arxiv.org/abs/2612.24908" style="color: inherit; text-decoration: none;">arXiv:2612.24908 [gr-qc]</a>.
+ 
 **8.**
 *Universal spiral structure in the transition from black-hole ringdown to tail.*\
 N. Rao, N. Loutrel, K. Destounis, S. Ma, E. Berti, **D. Gerosa**.\
@@ -755,4 +760,4 @@ E. Berti, et al. (53 authors incl. **D. Gerosa**).\
 
 
 <br><br>
-*Last updated: 2026-12-16 12:36:10 UTC*
+*Last updated: 2026-12-16 19:22:01 UTC*
