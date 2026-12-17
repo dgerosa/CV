@@ -1,8 +1,8 @@
 ## Citation Summary
 
-- **Total ADS citations**: 11774
+- **Total ADS citations**: 11770
 - **Total INSPIRE citations**: 12912
-- **Total MAX citations**: 13074
+- **Total MAX citations**: 13073
 - **h-index**: 51
 
 ## Paper list sorted by citation count
@@ -11,7 +11,7 @@
 |---|--------|------|-------|-----|---------|-----|
 | **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1825 | 1825 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1058 | 1058 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1021 | 900 | 1021 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1021 | 901 | 1021 |
 | **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 546 | 583 | 583 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 542 | 542 |
 | **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 523 | 523 |
@@ -19,7 +19,7 @@
 | **8** | Gerosa | 2017 | Are merging black holes born from stellar collapse or previous mergers? | 370 | 407 | 407 |
 | **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 352 | 384 | 384 |
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 245 | 278 | 278 |
-| **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 236 | 267 | 267 |
+| **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 234 | 266 | 266 |
 | **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 159 | 191 | 191 |
 | **13** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 165 | 179 | 179 |
 | **14** | Gerosa | 2015 | Multi-timescale analysis of phase transitions in precessing black-hole binaries | 150 | 178 | 178 |
@@ -65,7 +65,7 @@
 | **54** | Croon | 2026 | Can GW231123 have a stellar origin? | 45 | 43 | 45 |
 | **55** | Spadaro | 2023 | Glitch systematics on the observation of massive black-hole binaries with LISA | 37 | 44 | 44 |
 | **56** | Tso | 2019 | Optimizing LIGO with LISA forewarnings to improve black-hole spectroscopy | 38 | 44 | 44 |
-| **57** | Mancarella | 2025 | Sampling the full hierarchical population posterior distribution in gravitational-wave astronomy | 38 | 43 | 43 |
+| **57** | Mancarella | 2025 | Sampling the full hierarchical population posterior distribution in gravitational-wave astronomy | 37 | 43 | 43 |
 | **58** | Trifirò | 2016 | Distinguishing black-hole spin-orbit resonances by their gravitational wave signatures. II: Full parameter estimation | 35 | 43 | 43 |
 | **59** | Lodato | 2013 | Black hole mergers: do gas discs lead to spin alignment? | 40 | 41 | 41 |
 | **60** | Gerosa | 2023 | Efficient multi-timescale dynamics of precessing black-hole binaries | 37 | 40 | 40 |
@@ -84,7 +84,7 @@
 | **73** | Rosca-Mead | 2020 | Structure of neutron stars in massive scalar-tensor gravity | 29 | 32 | 32 |
 | **74** | Boschini | 2025 | Orbital eccentricity in general relativity from catastrophe theory | 26 | 30 | 30 |
 | **75** | Gerosa | 2024 | Quick recipes for gravitational-wave selection effects | 25 | 29 | 29 |
-| **76** | Pedrotti | 2026 | Cosmology with the angular cross-correlation of gravitational-wave and galaxy catalogs: forecasts for next-generation interferometers and the Euclid survey | 28 | 28 | 28 |
+| **76** | Pedrotti | 2026 | Cosmology with the angular cross-correlation of gravitational-wave and galaxy catalogs: forecasts for next-generation interferometers and the Euclid survey | 27 | 28 | 28 |
 | **77** | Sperhake | 2020 | Amplification of superkicks in black-hole binaries through orbital eccentricity | 27 | 28 | 28 |
 | **78** | Tenorio | 2025 | Scalable data-analysis framework for long-duration gravitational waves from compact binaries using short Fourier transforms | 25 | 27 | 27 |
 | **79** | Gangardt | 2021 | A taxonomy of black-hole binary spin precession and nutation | 22 | 27 | 27 |
@@ -217,4 +217,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-16 19:22:01 UTC*
+*Last updated: 2026-12-17 07:28:44 UTC*
