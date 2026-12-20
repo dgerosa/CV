@@ -1,8 +1,8 @@
 ## Citation Summary
 
 - **Total ADS citations**: 11815
-- **Total INSPIRE citations**: 12968
-- **Total MAX citations**: 13129
+- **Total INSPIRE citations**: 12972
+- **Total MAX citations**: 13133
 - **h-index**: 51
 
 ## Paper list sorted by citation count
@@ -20,9 +20,9 @@
 | **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 355 | 386 | 386 |
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 246 | 279 | 279 |
 | **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 236 | 269 | 269 |
-| **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 159 | 193 | 193 |
+| **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 159 | 194 | 194 |
 | **13** | Vitale | 2020 | Inferring the properties of a population of compact binaries in presence of selection effects | 165 | 180 | 180 |
-| **14** | Gerosa | 2015 | Multi-timescale analysis of phase transitions in precessing black-hole binaries | 153 | 178 | 178 |
+| **14** | Gerosa | 2015 | Multi-timescale analysis of phase transitions in precessing black-hole binaries | 153 | 179 | 179 |
 | **15** | Gerosa | 2013 | Resonant-plane locking and spin alignment in stellar-mass black-hole binaries: a diagnostic of compact-binary formation | 153 | 169 | 169 |
 | **16** | Islam | 2021 | Eccentric binary black hole surrogate models for the gravitational waveform and remnant properties: comparable mass, nonspinning case | 144 | 161 | 161 |
 | **17** | Ng | 2018 | Gravitational-wave astrophysics with effective-spin measurements: asymmetries and selection biases | 129 | 149 | 149 |
@@ -67,7 +67,7 @@
 | **56** | Tso | 2019 | Optimizing LIGO with LISA forewarnings to improve black-hole spectroscopy | 39 | 44 | 44 |
 | **57** | Mancarella | 2025 | Sampling the full hierarchical population posterior distribution in gravitational-wave astronomy | 37 | 43 | 43 |
 | **58** | Trifirò | 2016 | Distinguishing black-hole spin-orbit resonances by their gravitational wave signatures. II: Full parameter estimation | 35 | 43 | 43 |
-| **59** | Gerosa | 2023 | Efficient multi-timescale dynamics of precessing black-hole binaries | 39 | 41 | 41 |
+| **59** | Gerosa | 2023 | Efficient multi-timescale dynamics of precessing black-hole binaries | 39 | 42 | 42 |
 | **60** | Lodato | 2013 | Black hole mergers: do gas discs lead to spin alignment? | 40 | 41 | 41 |
 | **61** | Rosca-Mead | 2020 | Core collapse in massive scalar-tensor gravity | 32 | 40 | 40 |
 | **62** | Pacilio | 2024 | Flexible mapping of ringdown amplitudes for nonprecessing binary black holes | 33 | 39 | 39 |
@@ -75,9 +75,9 @@
 | **64** | Sayeb | 2021 | Massive black hole binary inspiral and spin evolution in a cosmological framework | 39 | 36 | 39 |
 | **65** | Baibhav | 2021 | Looking for the parents of LIGO's black holes | 34 | 38 | 38 |
 | **66** | Fumagalli | 2024 | Residual eccentricity as a systematic uncertainty on the formation channels of binary black holes | 35 | 34 | 35 |
-| **67** | Wong | 2019 | Machine-learning interpolation of population-synthesis simulations to interpret gravitational-wave observations: a case study | 29 | 35 | 35 |
-| **68** | Fumagalli | 2023 | Spin-eccentricity interplay in merging binary black holes | 30 | 34 | 34 |
-| **69** | Mould | 2022 | Gravitational-wave population inference at past time infinity | 30 | 34 | 34 |
+| **67** | Mould | 2022 | Gravitational-wave population inference at past time infinity | 30 | 35 | 35 |
+| **68** | Wong | 2019 | Machine-learning interpolation of population-synthesis simulations to interpret gravitational-wave observations: a case study | 29 | 35 | 35 |
+| **69** | Fumagalli | 2023 | Spin-eccentricity interplay in merging binary black holes | 30 | 34 | 34 |
 | **70** | Moore | 2021 | Population-informed priors in gravitational-wave astronomy | 31 | 33 | 33 |
 | **71** | Rosca-Mead | 2020 | Structure of neutron stars in massive scalar-tensor gravity | 29 | 33 | 33 |
 | **72** | Chamberlain | 2019 | Frequency-domain waveform approximants capturing Doppler shifts | 32 | 33 | 33 |
@@ -217,4 +217,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-19 06:33:13 UTC*
+*Last updated: 2026-12-20 06:40:41 UTC*
