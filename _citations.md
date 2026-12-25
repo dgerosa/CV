@@ -1,23 +1,23 @@
 ## Citation Summary
 
 - **Total ADS citations**: 11789
-- **Total INSPIRE citations**: 13011
-- **Total MAX citations**: 13167
+- **Total INSPIRE citations**: 13020
+- **Total MAX citations**: 13174
 - **h-index**: 51
 
 ## Paper list sorted by citation count
 
 | # | Author | Year | Title | ADS | INSPIRE | MAX |
 |---|--------|------|-------|-----|---------|-----|
-| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1830 | 1830 |
+| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1831 | 1831 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1063 | 1063 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1029 | 913 | 1029 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1029 | 915 | 1029 |
 | **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 546 | 588 | 588 |
-| **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 543 | 543 |
-| **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 528 | 528 |
-| **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 395 | 471 | 471 |
+| **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 542 | 542 |
+| **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 529 | 529 |
+| **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 395 | 473 | 473 |
 | **8** | Gerosa | 2017 | Are merging black holes born from stellar collapse or previous mergers? | 370 | 408 | 408 |
-| **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 354 | 386 | 386 |
+| **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 354 | 387 | 387 |
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 245 | 280 | 280 |
 | **11** | Afshordi | 2025 | Waveform modelling for the Laser Interferometer Space Antenna | 234 | 274 | 274 |
 | **12** | Varma | 2019 | High-accuracy mass, spin, and recoil predictions of generic black-hole merger remnants | 159 | 194 | 194 |
@@ -37,7 +37,7 @@
 | **26** | Taylor | 2018 | Mining gravitational-wave catalogs to understand binary stellar evolution: a new hierarchical bayesian framework | 103 | 112 | 112 |
 | **27** | Vitale | 2017 | Impact of Bayesian priors on the characterization of binary black hole coalescences | 97 | 111 | 111 |
 | **28** | Moore | 2019 | Are stellar-mass black-hole binaries too quiet for LISA? | 95 | 108 | 108 |
-| **29** | Gerosa | 2021 | A generalized precession parameter $$\chi_\mathrm{p}$$ to interpret gravitational-wave data | 80 | 96 | 96 |
+| **29** | Gerosa | 2021 | A generalized precession parameter $$\chi_\mathrm{p}$$ to interpret gravitational-wave data | 80 | 97 | 97 |
 | **30** | Korol | 2020 | Populations of double white dwarfs in Milky Way satellites and their detectability with LISA | 93 | 95 | 95 |
 | **31** | O'Shaughnessy | 2017 | Inferences about supernova physics from gravitational-wave measurements: GW151226 spin misalignment as an indicator of strong black-hole natal kicks | 82 | 94 | 94 |
 | **32** | Bouffanais | 2019 | Constraining the fraction of binary black holes formed in isolation and young star clusters with gravitational-wave data | 80 | 83 | 83 |
@@ -94,8 +94,8 @@
 | **83** | Nealon | 2022 | The Bardeen-Petterson effect in accreting supermassive black-hole binaries: disc breaking and critical obliquity | 26 | 19 | 26 |
 | **84** | Nobili | 2025 | Ringdown mode amplitudes of precessing binary black holes | 22 | 25 | 25 |
 | **85** | Gerosa | 2019 | Wide nutation: binary black-hole spins repeatedly oscillating from full alignment to full anti-alignment | 23 | 25 | 25 |
-| **86** | Mould | 2020 | Endpoint of the up-down instability in precessing binary black holes | 19 | 24 | 24 |
-| **87** | Speri | 2026 | Single-harmonic search for extreme mass-ratio inspirals | 20 | 23 | 23 |
+| **86** | Speri | 2026 | Single-harmonic search for extreme mass-ratio inspirals | 20 | 24 | 24 |
+| **87** | Mould | 2020 | Endpoint of the up-down instability in precessing binary black holes | 19 | 24 | 24 |
 | **88** | Varma | 2021 | Up-down instability of binary black holes in numerical relativity | 18 | 23 | 23 |
 | **89** | Gerosa | 2017 | On the equal-mass limit of precessing black-hole binaries | 19 | 23 | 23 |
 | **90** | Boschini | 2023 | Extending black-hole remnant surrogate models to extreme mass ratios | 18 | 22 | 22 |
@@ -106,9 +106,9 @@
 | **95** | Gerosa | 2020 | The Bardeen-Petterson effect in accreting supermassive black-hole binaries: a systematic approach | 20 | 20 | 20 |
 | **96** | Mould | 2024 | Calibrating signal-to-noise ratio detection thresholds using gravitational-wave catalogs | 18 | 19 | 19 |
 | **97** | Tenorio | 2025 | Where did heavy binaries go? Gravitational-wave populations using Delaunay triangulation with optimized complexity | 16 | 18 | 18 |
-| **98** | Spadaro | 2026 | Accurate and efficient simulation-based inference for massive black-hole binaries with LISA | 12 | 16 | 16 |
-| **99** | Fabbri | 2025 | Reconstructing parametric gravitational-wave population fits from non-parametric results without refitting the data | 14 | 16 | 16 |
-| **100** | Gerosa | 2017 | filltex: Automatic queries to ADS and INSPIRE databases to fill LaTex bibliography | 13 | 16 | 16 |
+| **98** | Gerosa | 2017 | filltex: Automatic queries to ADS and INSPIRE databases to fill LaTex bibliography | 13 | 17 | 17 |
+| **99** | Spadaro | 2026 | Accurate and efficient simulation-based inference for massive black-hole binaries with LISA | 12 | 16 | 16 |
+| **100** | Fabbri | 2025 | Reconstructing parametric gravitational-wave population fits from non-parametric results without refitting the data | 14 | 16 | 16 |
 | **101** | Steinle | 2023 | The Bardeen-Petterson effect, disk breaking, and the spin orientations of supermassive black-hole binaries | 13 | 15 | 15 |
 | **102** | Reali | 2020 | Mapping the asymptotic inspiral of precessing binary black holes to their merger remnants | 12 | 15 | 15 |
 | **103** | Mould | 2026 | Gravitational-wave astronomy requires population-informed parameter estimation | 9 | 14 | 14 |
@@ -217,4 +217,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-24 07:34:15 UTC*
+*Last updated: 2026-12-25 07:52:07 UTC*
