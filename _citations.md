@@ -1,8 +1,8 @@
 ## Citation Summary
 
-- **Total ADS citations**: 11789
+- **Total ADS citations**: 11787
 - **Total INSPIRE citations**: 13020
-- **Total MAX citations**: 13174
+- **Total MAX citations**: 13172
 - **h-index**: 51
 
 ## Paper list sorted by citation count
@@ -11,7 +11,7 @@
 |---|--------|------|-------|-----|---------|-----|
 | **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1831 | 1831 |
 | **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1063 | 1063 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1029 | 915 | 1029 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1028 | 915 | 1028 |
 | **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 546 | 588 | 588 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 542 | 542 |
 | **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 529 | 529 |
@@ -51,7 +51,7 @@
 | **40** | Gupta | 2020 | Black holes in the low mass gap: Implications for gravitational wave observations | 62 | 67 | 67 |
 | **41** | Gerosa | 2015 | Precessional instability in binary black holes with aligned spins | 58 | 67 | 67 |
 | **42** | Gerosa | 2016 | Numerical simulations of stellar collapse in scalar-tensor theories of gravity | 54 | 66 | 66 |
-| **43** | Gangardt | 2024 | pAGN: the one-stop solution for AGN disc modeling | 65 | 61 | 65 |
+| **43** | Gangardt | 2024 | pAGN: the one-stop solution for AGN disc modeling | 64 | 61 | 64 |
 | **44** | Gerosa | 2020 | Astrophysical implications of GW190412 as a remnant of a previous black-hole merger | 58 | 63 | 63 |
 | **45** | Gerosa | 2015 | Spin alignment and differential accretion in merging black hole binaries | 61 | 54 | 61 |
 | **46** | Gerosa | 2014 | Distinguishing black-hole spin-orbit resonances by their gravitational-wave signatures | 49 | 61 | 61 |
@@ -217,4 +217,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-25 07:52:07 UTC*
+*Last updated: 2026-12-26 07:31:12 UTC*
