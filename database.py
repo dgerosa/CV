@@ -35,7 +35,7 @@ if submitted:
         "journal":  "",
         "link":     "",
         "arxiv":    "arXiv:2612.24908 [gr-qc]",
-        "ads":      "2026arXiv2261224908S",
+        "ads":      "2026arXiv261224908S",
         "inspire":  "Santos:2026rar",
         "more":     ""
         })
