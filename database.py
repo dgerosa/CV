@@ -140,7 +140,7 @@ if published:
         "journal":  "\prd 114 (2026) 123033",
         "link":     "https://journals.aps.org/prd/abstract/10.1103/qnf2-fh2j",
         "arxiv":    "arXiv:2609.31879 [astro-ph.HE]",
-        "ads":      "2026arXiv260931879D",
+        "ads":      "2026PhRvD.114l3033D",
         "inspire":  "Dossena:2026cwf",
         "more":     ""
         })
