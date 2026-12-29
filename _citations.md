@@ -1,21 +1,21 @@
 ## Citation Summary
 
 - **Total ADS citations**: 11787
-- **Total INSPIRE citations**: 13020
-- **Total MAX citations**: 13172
+- **Total INSPIRE citations**: 13027
+- **Total MAX citations**: 13178
 - **h-index**: 51
 
 ## Paper list sorted by citation count
 
 | # | Author | Year | Title | ADS | INSPIRE | MAX |
 |---|--------|------|-------|-----|---------|-----|
-| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1831 | 1831 |
-| **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1063 | 1063 |
-| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1028 | 915 | 1028 |
+| **1** | Berti | 2015 | Testing general relativity with present and future astrophysical observations | 1607 | 1833 | 1833 |
+| **2** | Barack | 2019 | Black holes, gravitational waves and fundamental physics: a roadmap | 963 | 1064 | 1064 |
+| **3** | Amaro-Seoane | 2022 | Astrophysics with the Laser Interferometer Space Antenna | 1028 | 916 | 1028 |
 | **4** | Varma | 2019 | Surrogate models for precessing binary black hole simulations with unequal masses | 546 | 588 | 588 |
 | **5** | Belczynski | 2020 | Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes | 508 | 542 | 542 |
-| **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 529 | 529 |
-| **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 395 | 473 | 473 |
+| **6** | Barausse | 2020 | Prospects for fundamental physics with LISA | 454 | 531 | 531 |
+| **7** | Arun | 2022 | New horizons for fundamental physics with LISA | 395 | 474 | 474 |
 | **8** | Gerosa | 2017 | Are merging black holes born from stellar collapse or previous mergers? | 370 | 408 | 408 |
 | **9** | Gerosa | 2021 | Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures | 354 | 387 | 387 |
 | **10** | Gerosa | 2018 | Spin orientations of merging black holes formed from the evolution of stellar binaries | 245 | 280 | 280 |
@@ -217,4 +217,4 @@
 
 
 <br><br>
-*Last updated: 2026-12-28 08:23:56 UTC*
+*Last updated: 2026-12-29 08:32:55 UTC*
