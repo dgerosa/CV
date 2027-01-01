@@ -3325,7 +3325,7 @@ if fellowships:
         })
     
     group['fellowships']['data'].append({
-        "name":         "Swetha Baghwat",
+        "name":         "Swetha Bhagwat",
         "where":        "Birmingham",
         "fellowship":   "UKRI Stephen Hawking Fellow",
         "start":        "2022",
