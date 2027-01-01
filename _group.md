@@ -133,7 +133,7 @@ Here are the amazing students who are currently completing research projects wit
 - **Ssohrab Borhanian**. Milano-Bicocca, 2023–2026. Supported by the ERC.
 - **Arianna Renzini**. Milano-Bicocca, 2023–2025. Marie Skłodowska-Curie Fellow. Then permanent researcher at ETH Zurich (Switzerland).
 - **Costantino Pacilio**. Milano-Bicocca, 2022–2025. Supported by the ERC. Then permanent researcher at INFN, Rome (Italy).
-- **Swetha Baghwat**. Birmingham, 2022–2025. Stephen Hawking Fellow.
+- **Swetha Bhagwat**. Birmingham, 2022–2025. Stephen Hawking Fellow.
 - **Michele Mancarella**. Milano-Bicocca, 2022–2024. Supported by the ERC. Then faculty at the University of Aix-Marseille (France).
 - **Nathan Steinle**. Birmingham, 2021–2023. Supported by the Leverhulme Trust. Then postdoc at the University of Manitoba, Winnipeg (Canada).
 - **Nicola Giacobbo**. Birmingham, 2020–2021. Supported by the Leverhulme Trust. Then software developer at IRS Srl (Italy).
@@ -244,4 +244,4 @@ Here are the amazing students who are currently completing research projects wit
 
 
 <br><br>
-*Last updated: 2027-01-01 08:38:45 UTC*
+*Last updated: 2027-01-01 12:15:02 UTC*
